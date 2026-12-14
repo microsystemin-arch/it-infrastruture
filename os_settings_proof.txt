@@ -1,0 +1,42 @@
+CYBER CAFE RECEPTION - WINDOWS SETTINGS PROOF
+
+Computer: Windows PC
+Power Plan: High Performance
+Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf
+
+========================================
+
+REGIONAL CULTURE
+========================================
+
+Original Culture: en-IN (English - India)
+Applied Culture: en-IN (English - India)
+Verification: SUCCESS
+
+Note: Original culture was already en-IN.
+
+Setting: Turn off display after
+
+Original AC Value: 0x00001c20 (7200 seconds / 120 minutes)
+Applied AC Value: 0x00000258 (600 seconds / 10 minutes)
+
+Verification: SUCCESS
+
+Setting: Sleep after
+
+Original AC Value: 0x00000000 (Never)
+Applied AC Value: 0x00000708 (1800 seconds / 30 minutes)
+
+Verification: SUCCESS
+
+Get-Culture: en-IN
+Screen Timeout AC: 600 seconds (10 minutes)
+Sleep Timeout AC: 1800 seconds (30 minutes)
+
+Power Plan Activated: Yes
+
+Original Culture: en-IN (already unchanged)
+Original Screen Timeout: 7200 seconds
+Original Sleep Timeout: 0 seconds (Never)
+
+Restoration Status: COMPLETED 

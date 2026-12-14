@@ -1,0 +1,58 @@
+MACOS INFORMATION SHEET
+
+Method: Apple's official online documentation
+Status: documented, not tested
+
+1. MACOS VERSION INFORMATION
+
+Product Name: macOS (documented, not tested)
+Product Version: Not collected (documented, not tested)
+Build Version: Not collected (documented, not tested)
+
+2. HARDWARE INFORMATION
+
+Model Name: Not collected (documented, not tested)
+Model Identifier: Not collected (documented, not tested)
+Chip/Processor: Not collected (documented, not tested)
+Memory: Not collected (documented, not tested)
+Serial Number: REDACTED
+Username: REDACTED
+
+3. SOFTWARE INFORMATION
+
+Operating System: macOS (documented, not tested)
+System Information: Provides hardware and software details (documented, not tested)
+
+4. TERMINAL COMMANDS REFERENCED
+
+Command 1: sw_vers
+Purpose: Displays macOS product name, version and build number.
+Status: documented, not tested
+
+Command 2: system_profiler SPSoftwareDataType SPHardwareDataType
+Purpose: Displays macOS software and hardware information.
+Status: documented, not tested
+
+5. VERIFICATION METHOD
+
+Apple Menu > System Settings > General > About
+
+System Report provides additional hardware and software details.
+
+Status: documented, not tested
+
+6. PRIVACY AND SAFETY
+
+Serial Number: REDACTED
+Username: REDACTED
+macOS was not installed on non-Apple hardware or in a virtual machine.
+
+7. OFFICIAL SOURCES
+
+Apple Support:
+https://support.apple.com/guide/mac-help/welcome/mac
+
+Apple System Information User Guide:
+https://support.apple.com/guide/system-information/welcome/mac
+
+END OF REPORT
